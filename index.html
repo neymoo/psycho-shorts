@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psycho Shorts — application personnelle de publication</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #07080C; color: #E9ECF5;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; }
+  .badge {
+    display: inline-block; padding: 6px 14px; border-radius: 999px;
+    background: rgba(124,140,255,.14); color: #9BA8FF;
+    font-size: 13px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700;
+  }
+  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 22px 0 10px; letter-spacing: -.02em; }
+  .lead { font-size: 19px; color: #A9B1C6; margin: 0 0 40px; }
+  h2 { font-size: 20px; margin: 44px 0 12px; color: #F4F6FA; }
+  p, li { color: #C3CADB; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  a { color: #9BA8FF; }
+  footer {
+    margin-top: 64px; padding-top: 22px; border-top: 1px solid #1C2030;
+    font-size: 14px; color: #78808F;
+  }
+  .card {
+    border: 1px solid #1C2030; border-radius: 16px; padding: 22px 24px;
+    background: linear-gradient(180deg, #0B0D14, #080910); margin: 28px 0;
+  }
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">Application personnelle</span>
+  <h1>Psycho Shorts</h1>
+  <p class="lead">Outil personnel de publication de vidéos courtes de vulgarisation en psychologie.</p>
+
+  <div class="card">
+    <p><strong>Psycho Shorts</strong> est une application développée et utilisée par une seule
+    personne, pour sa propre chaîne. Elle ne propose aucun service à des tiers, ne crée aucun
+    compte utilisateur et ne collecte aucune donnée personnelle.</p>
+  </div>
+
+  <h2>À quoi sert l'application</h2>
+  <p>Elle automatise une chaîne de production entièrement locale : rédaction d'un script,
+  synthèse d'une voix-off, montage d'une vidéo verticale au format 9:16, puis envoi de la vidéo
+  terminée sur la chaîne YouTube de son auteur.</p>
+
+  <h2>Services Google utilisés</h2>
+  <ul>
+    <li><strong>YouTube Data API v3</strong> — dépôt des vidéos sur la chaîne de l'auteur et
+    lecture du statut de publication de ces vidéos.</li>
+  </ul>
+  <p>L'application utilise les services API de YouTube. En l'utilisant, l'auteur est soumis aux
+  <a href="https://www.youtube.com/t/terms" rel="noopener">conditions d'utilisation de YouTube</a>.
+  Aucune donnée issue de l'API n'est conservée au-delà du nécessaire technique, ni transmise
+  à un tiers.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question : <a href="mailto:neymo5615@gmail.com">neymo5615@gmail.com</a></p>
+
+  <footer>
+    <a href="./privacy.html">Politique de confidentialité</a> ·
+    <a href="./terms.html">Conditions d'utilisation</a>
+  </footer>
+</main>
+</body>
+</html>
